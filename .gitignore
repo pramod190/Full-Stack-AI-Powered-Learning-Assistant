@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment files
+.env
+.env.local
+.env.production
+**/.env
+
+# Build outputs
+dist/
+build/
+**/dist/
+
+# Uploads (real PDF files)
+backend/uploads/
+uploads/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Coverage
+coverage/
+**/coverage/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# MongoDB
+data/
+
+# Docker
+.docker/
