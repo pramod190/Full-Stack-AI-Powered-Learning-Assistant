@@ -22,7 +22,7 @@ function StatCard({ config, value, idx }) {
       position: 'relative', overflow: 'hidden'
     }}>
       {/* BG glow */}
-      <div style={{ position: 'absolute', top: '-20px', right: '-20px', width: '100px', height: '100px', borderRadius: '50%', background: glow, filter: 'blur(40px)', opacity: 0.12, pointerEvents: 'none' }} />
+      <div style={{ position: 'absolute', top: '-20px', right: '-20px', width: '100px', height: '100px', borderRadius: '50%', background: glow, filter: 'blur(40px)', opacity: 0.15, pointerEvents: 'none' }} />
 
       <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', marginBottom: '1rem' }}>
         <div style={{ width: '42px', height: '42px', borderRadius: '11px', background: 'linear-gradient(135deg,' + grad[0] + ',' + grad[1] + ')', display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 4px 14px ' + glow + '40', flexShrink: 0 }}>
@@ -66,7 +66,7 @@ export default function DashboardPage() {
           </span>
         </div>
         <h1 style={{ fontFamily: "'Space Grotesk',sans-serif", fontSize: '2.25rem', fontWeight: 700, color: '#f0f4ff', letterSpacing: '-0.04em', lineHeight: 1.2 }}>
-          Hey, <span style={{ background: 'linear-gradient(135deg,#6366f1,#8b5cf6,#ec4899)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>{user?.name?.split(' ')[0]}</span> 👋
+          Hey, <span style={{ background: 'linear-gradient(135deg,#6366f1)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>{user?.name?.split(' ')[0]}</span>
         </h1>
         <p style={{ color: 'rgba(255,255,255,0.4)', marginTop: '0.4rem', fontSize: '0.9rem' }}>
           Here's your learning progress at a glance

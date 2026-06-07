@@ -99,7 +99,7 @@ export default function Sidebar() {
       })}>
         <div style={{
           width: '30px', height: '30px', borderRadius: '50%', flexShrink: 0,
-          background: 'linear-gradient(135deg, #6366f1, #ec4899)',
+          background: 'linear-gradient(135deg, #6366f1)',
           display: 'flex', alignItems: 'center', justifyContent: 'center',
           color: 'white', fontSize: '0.8rem', fontWeight: 700,
           boxShadow: '0 2px 8px rgba(99,102,241,0.3)'

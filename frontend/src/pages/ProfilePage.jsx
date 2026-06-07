@@ -54,7 +54,7 @@ export default function ProfilePage() {
       <div className="glass-card fade-up" style={{ padding:'2rem', marginBottom:'1.25rem', display:'flex', alignItems:'center', gap:'1.5rem', position:'relative', overflow:'hidden' }}>
         <div style={{ position:'absolute', top:0, left:0, right:0, height:'1px', background:'linear-gradient(90deg,transparent,rgba(99,102,241,0.4),transparent)' }} />
         <div style={{ position:'relative', flexShrink:0 }}>
-          <div style={{ width:'72px', height:'72px', borderRadius:'50%', background:'linear-gradient(135deg,#6366f1,#8b5cf6,#ec4899)', display:'flex', alignItems:'center', justifyContent:'center', color:'white', fontSize:'1.75rem', fontWeight:800, fontFamily:"'Space Grotesk',sans-serif", boxShadow:'0 8px 24px rgba(99,102,241,0.4)' }}>
+          <div style={{ width:'72px', height:'72px', borderRadius:'50%', background:'linear-gradient(135deg,#6366f1)', display:'flex', alignItems:'center', justifyContent:'center', color:'white', fontSize:'1.75rem', fontWeight:800, fontFamily:"'Space Grotesk',sans-serif", boxShadow:'0 8px 24px rgba(106, 108, 230, 0.4)' }}>
             {initial}
           </div>
           <div style={{ position:'absolute', inset:'-3px', borderRadius:'50%', background:'conic-gradient(from 0deg,#6366f1,#8b5cf6,#ec4899,#6366f1)', zIndex:-1, animation:'spin 4s linear infinite', opacity:0.5 }} />

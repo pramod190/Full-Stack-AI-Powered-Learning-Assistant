@@ -56,7 +56,7 @@ export default function RegisterPage() {
 
       <div style={{ width: '100%', maxWidth: '440px', position: 'relative', zIndex: 1 }} className="fade-up">
         <div style={{ textAlign: 'center', marginBottom: '2.5rem' }}>
-          <div style={{ width: '64px', height: '64px', margin: '0 auto 1.25rem', background: 'linear-gradient(135deg, #8b5cf6, #ec4899)', borderRadius: '20px', display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 8px 32px rgba(139,92,246,0.45)', animation: 'float 3s ease-in-out infinite' }}>
+          <div style={{ width: '64px', height: '64px', margin: '0 auto 1.25rem', background: 'linear-gradient(135deg, #8b5cf6', borderRadius: '20px', display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 8px 32px rgba(139,92,246,0.45)', animation: 'float 3s ease-in-out infinite' }}>
             <Sparkles size={30} color="white" />
           </div>
           <h1 style={{ fontFamily: "'Space Grotesk',sans-serif", fontSize: '2rem', fontWeight: 700, color: '#f0f4ff', letterSpacing: '-0.03em', marginBottom: '0.5rem' }}>Start learning smarter</h1>

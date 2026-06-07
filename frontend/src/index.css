@@ -23,7 +23,7 @@
   --brand-1: #6366f1;
   --brand-2: #8b5cf6;
   --brand-3: #ec4899;
-  --gradient-brand: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #ec4899 100%);
+  --gradient-brand: linear-gradient(135deg, #8b5cf6 100%);
   --gradient-brand-soft: linear-gradient(135deg, rgba(99,102,241,0.15) 0%, rgba(139,92,246,0.15) 100%);
 
   /* Accent colours */
